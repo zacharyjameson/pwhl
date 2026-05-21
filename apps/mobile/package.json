@@ -9,6 +9,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@pwhl/shared": "*"
+    "@pwhl/shared-types": "*"
   }
 }

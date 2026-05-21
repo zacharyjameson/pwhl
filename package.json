@@ -2,10 +2,10 @@
   "name": "pwhl",
   "private": true,
   "workspaces": [
-    "packages/shared",
-    "packages/mobile",
-    "packages/backend",
-    "packages/infra"
+    "apps/*",
+    "services/*",
+    "packages/*",
+    "infra"
   ],
   "scripts": {
     "typecheck": "npm run typecheck --workspaces --if-present",
