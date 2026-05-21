@@ -1,0 +1,14 @@
+{
+  "name": "@pwhl/mobile",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pwhl/shared": "*"
+  }
+}

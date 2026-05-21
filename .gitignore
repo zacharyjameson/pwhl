@@ -1,0 +1,18 @@
+node_modules/
+dist/
+build/
+cdk.out/
+.expo/
+*.tsbuildinfo
+
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/settings.json
+.idea/
